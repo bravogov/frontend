@@ -86,6 +86,8 @@ en:
     visit: 'Visit:'
     was: was
   components:
+    feedback:
+      dont_include_personal_info: Do not include personal information, passwords, payment card details or confidential case information. Use the appropriate secure service for enquiries about your own circumstances.
     share_links:
       share_this_page: Share this page
   contact:
