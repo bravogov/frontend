@@ -16,7 +16,16 @@ RSpec.describe "Help" do
 
       expect(page).to have_title("Help using GOV.UH")
       expect(page).to have_link(href: "/help/about-govuh")
-      expect(page).to have_link(href: "/help/reuse-govuh-content")
+      expect(page).to have_link(href: "/help/accessibility-statement")
+      expect(page).to have_link(href: "/help/terms-conditions")
+      expect(page).to have_link(href: "/contact/gov-uh/security-vulnerability")
+      expect(page).to have_link(href: "/government/organisations/the-national-archives/crown-copyright/")
+      expect(page).to have_link(href: "/contact")
+      expect(page).not_to have_link(href: "/help/reuse-govuh-content")
+      expect(page).not_to have_link(href: "/help/beta")
+      expect(page).not_to have_link(href: "/help/browsers")
+      expect(page).not_to have_link(href: "/help/update-email-notifications")
+      expect(page).not_to have_text("GOV.UK")
       expect(page).not_to have_link(href: "/help/about-govuk")
       expect(page).not_to have_link(href: "/help/reuse-govuk-content")
     end
