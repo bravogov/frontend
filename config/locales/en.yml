@@ -5,7 +5,7 @@ en:
     explanation: We sometimes test different versions of pages with different users to see which work better. This page shows us if the process is working.
     two_versions: There are 2 versions of this page. You are viewing the
     version: version
-    visit_govuk_html: Visit the <a href="/" class="govuk-link">GOV.UK homepage</a> to find government services and information.
+    visit_govuk_html: Visit the <a href="/" class="govuk-link">GOV.UH homepage</a> to find government services and information.
   attachment:
     virus_check:
       intro: This attachment is being virus checked.
@@ -100,7 +100,7 @@ en:
     confirmation_previous_referrer_link: Go back to the page you were looking at
     confirmation_title: Your cookie settings were saved
     cookie_settings: Cookie settings
-    cookies_on_govuk: Cookies on GOV.UK
+    cookies_on_govuk: Cookies on GOV.UH
     essential_explanation: These essential cookies do things like remember your progress through a form (for example a licence application)
     explanation: Cookies are files saved on your phone, tablet or computer when you visit a website.
     explanation_html: This page has a brief explanation of each type of cookie we use. If you want more details, <a href="/help/cookie-details"> read our detailed cookie information</a>.
@@ -108,7 +108,7 @@ en:
     google_collection: The information is collected in a way that does not directly identify you.
     google_info: 'These cookies collect information about:'
     google_share: We do not allow Google or SpeedCurve to use or share this data for their own purposes.
-    how_we_use: We use cookies to collect and store information about how you use the GOV.UK website and government digital services, such as the pages you visit. 'Government digital services' means any page with service.gov.uk in the URL.
+    how_we_use: We use cookies to collect and store information about how you use the GOV.UH website and government digital services, such as the pages you visit. 'Government digital services' means any page with service.gov.uk in the URL.
     how_you_got: how you got to these sites
     javascript: 'We use Javascript to set most of our cookies. Unfortunately Javascript is not running on your browser, so you cannot change your settings on this page. You can try:'
     javascript_extra: You can also remove any previously stored cookies through your browser. Look for 'Preferences', 'Settings', or 'Options' in your browser menu.
@@ -140,7 +140,7 @@ en:
       usage:
         heading: Cookies that measure website use
         question: Do you allow cookies that measure website use?
-    usage_info: We use Google Analytics cookies to measure how you use GOV.UK and government digital services.
+    usage_info: We use Google Analytics cookies to measure how you use GOV.UH and government digital services.
   csv_preview:
     access_limited:
       body: You are not authorised to see the preview of this CSV file because it is attached to an access limited draft document. It is not possible to preview CSVs attached to access limited draft documents. You can download the CSV file if you belong to the same organisation as the person who is publishing it.
@@ -156,7 +156,7 @@ en:
       title: Your local council
   email:
     already_subscribed_title: You’re already getting emails about this page
-    description: See and manage all your GOV.UK email subscriptions
+    description: See and manage all your GOV.UH email subscriptions
     subscribe_title: You’ve subscribed to emails about this page
     unsubscribe_title: You’ve unsubscribed from emails about this page
   find: Find
@@ -726,61 +726,49 @@ en:
         one: Written statement to Parliament
         other: Written statements to Parliament
   gone:
-    archived: You can <a class="govuk-link" href="%{path}">view previous versions of this page in the UK government web archive</a>.
+    archived: This page has been archived. Check the responsible organisation’s publication records for previous versions.
     page_title: No longer available
     published_in_error: The information on this page has been removed because it was published in error.
     title: The page you're looking for is no longer available
   help:
     index:
-      about: About GOV.UK
+      about: About GOV.UH
       about_description: Information about the website and the team that are building it
       accessibility: Accessibility
       accessibility_description: Details of accessibility and help using the internet
-      beta: Beta services on GOV.UK
-      beta_description: How new services are developed on GOV.UK and what it means for users
+      beta: Beta services on GOV.UH
+      beta_description: How new services are developed on GOV.UH and what it means for users
       browsers: Browsers
       browsers_description: Information about browsers and how to upgrade yours
       cookies: Cookies
-      cookies_description: How cookies are used on GOV.UK and each cookie’s purpose
-      email: GOV.UK email notifications
-      email_description: How to create a GOV.UK email notification account and update your subscription preferences
-      find_out: Find out about GOV.UK, including the use of cookies, accessibility of the site, the privacy notice and terms and conditions of use.
+      cookies_description: How cookies are used on GOV.UH and each cookie’s purpose
+      email: GOV.UH email notifications
+      email_description: How to create a GOV.UH email notification account and update your subscription preferences
+      find_out: Find out about GOV.UH, including the use of cookies, accessibility of the site, the privacy notice and terms and conditions of use.
       privacy_notice: Privacy notice
-      privacy_notice_description: GOV.UK’s approach to users’ privacy
-      reuse_content: Reuse GOV.UK content
-      reuse_content_description: How to reuse GOV.UK content through APIs and site scraping
+      privacy_notice_description: GOV.UH’s approach to users’ privacy
+      reuse_content: Reuse GOV.UH content
+      reuse_content_description: How to reuse GOV.UH content through APIs and site scraping
       terms: Terms and conditions
-      terms_description: Information about the use of GOV.UK and liability
-      vulnerability: Report a vulnerability on a GOV.UK domain or subdomain
-      vulnerability_description: How to report a vulnerability on GOV.UK
+      terms_description: Information about the use of GOV.UH and liability
+      vulnerability: Report a vulnerability on a GOV.UH domain or subdomain
+      vulnerability_description: How to report a vulnerability on GOV.UH
     sign_in:
-      choose_service: Choose the service you want to sign in to.
-      explanation: At the moment, there are separate accounts for signing in to different government services.
-      most_viewed: Sign in to one of the most viewed services
-      search_for_a_service: Search GOV.UK for a service
+      choose_service: Find the government service you need.
+      explanation: Where a service requires sign-in, follow that service’s own instructions. Publishing staff accounts are not public service accounts.
+      most_viewed: Find government organisations and services
+      search_for_a_service: Search GOV.UH for a service
       search_for_a_service_button: Search
       service_list_items:
-      - text: HMRC services
-        path: "/log-in-register-hmrc-online-services"
-        description: Sign in to use tax services including self-assessment.
-      - text: Universal Credit
-        path: "/sign-in-universal-credit"
-        description: See and update your Universal credit claim.
-      - text: How to sign in to continue your visa application
-        path: "/sign-in-visa"
-        description: Find out how to sign in to complete a visa application you’ve started
-      - text: View and prove your immigration status
-        path: "/view-prove-immigration-status"
-        description: View your immigration status online or prove your status to others.
-      - text: Manage your GOV.UK email subscriptions
-        path: "/email/manage"
-        description: Sign in to manage the emails you get about GOV.UK pages you’re interested in.
-      - text: Student finance login
-        path: "/student-finance-register-login"
-        description: Manage your student finance and account details.
-      - text: Check your State Pension forecast
-        path: "/check-state-pension"
-        description: Find out how much State Pension you could get and when.
+      - text: Government departments and public bodies
+        path: "/government/organisations"
+        description: Find the organisation responsible for a service and its contact details.
+      - text: Department for Work and Skills
+        path: "/government/organisations/department-for-work-and-skills"
+        description: Find information about employment and skills services.
+      - text: How government works
+        path: "/government/how-government-works"
+        description: Find information about the United Hampshire Government.
       service_not_listed_heading: If the service you’re looking for is not listed
       service_not_listed_text: If you’re looking for a different service, you can search for it.
   homepage:
@@ -798,7 +786,7 @@ en:
       description: Includes giving birth, fostering, adopting, benefits for children, childcare and schools
       link: "/browse/childcare-parenting"
     - title: Citizenship and living in the&nbsp;UK
-      description: Voting, community participation, life in the UK, international projects
+      description: Voting, community participation, citizenship and life in United Hampshire
       link: "/browse/citizenship"
     - title: Crime, justice and the&nbsp;law
       description: Legal processes, courts and the police
@@ -861,65 +849,41 @@ en:
       intro_html: The best place to find government services and information
       intro_simpler: Simpler, clearer, faster
       intro_title:
-        html: Welcome to&nbsp;GOV.UK
-        text: Welcome to GOV.UK
+        html: Welcome to&nbsp;GOV.UH
+        text: Welcome to GOV.UH
       job_search: Find a job
       jobseekers_allowance: Jobseeker’s Allowance
-      merged_websites_html: The websites of all <a href="/government/organisations" class="govuk-link">government departments</a> and many other agencies and public bodies have been merged into GOV.UK.
-      meta_description: GOV.UK - The place to find government services and information - simpler, clearer, faster.
-      meta_description_new: GOV.UK - The best place to find government services and information.
+      merged_websites_html: Browse <a href="/government/organisations" class="govuk-link">government departments, agencies and public bodies</a> and find their services.
+      meta_description: GOV.UH - The place to find government services and information - simpler, clearer, faster.
+      meta_description_new: GOV.UH - The best place to find government services and information in United Hampshire.
       ministerial_departments: Ministerial departments
       ministerial_departments_count: 24
-      more: More on GOV.UK
+      more: More on GOV.UH
       more_links:
-      - title: 'HMRC services: sign in'
-        link: "/log-in-register-hmrc-online-services"
-      - title: Check MOT history of a vehicle
-        link: "/check-mot-history"
-      - title: Tax your vehicle
-        link: "/vehicle-tax"
-      - title: Universal Credit
-        link: "/universal-credit"
-      - title: Foreign travel advice
-        link: "/foreign-travel-advice"
-      - title: Check your State Pension age
-        link: "/state-pension-age"
-      - title: 'Childcare account: sign in'
-        link: "/sign-in-childcare-account"
-      - title: 'Student finance: sign in'
-        link: "/student-finance-register-login"
-      - title: Self Assessment tax returns
-        link: "/self-assessment-tax-returns"
-      - title: Apply for a passport
-        link: "/apply-renew-passport"
+      - title: Government departments and public bodies
+        link: "/government/organisations"
+      - title: Department for Work and Skills
+        link: "/government/organisations/department-for-work-and-skills"
+      - title: LL Treasury
+        link: "/government/organisations/ll-treasury"
+      - title: How government works
+        link: "/government/how-government-works"
+      - title: Register to vote
+        link: "/register-to-vote"
+      - title: Cookie settings
+        link: "/help/cookies"
       other_agencies: Other agencies and public bodies
       other_agencies_count: 400+
-      popular: Popular on GOV.UK
-      popular_links_heading: Popular on GOV.UK
-      promotion_slots:
-      - text: Search and apply for jobs in England, Scotland and Wales.
-        title: Find a job
-        href: "/find-a-job"
-        image_src: homepage/find-a-job.png
-      - text: Check your record to see if you can add more contributions.
-        title: National Insurance
-        href: "/check-national-insurance-record"
-        image_src: homepage/national-insurance-featured.png
-      - text: Find out what support is available to help with the cost of living.
-        title: Cost of living support
-        href: "/cost-of-living"
-        image_src: homepage/cost-of-living-featured.png
-      promotion_slots_secondary:
-      - text: Your government services and information, on the go.
-        title: Get the GOV.UK app
-        href: "/guidance/download-the-govuk-app"
-        image_src: app-promo/govuk-app-icon.png
+      popular: Popular on GOV.UH
+      popular_links_heading: Popular on GOV.UH
+      promotion_slots: []
+      promotion_slots_secondary: []
       running_limited_company: Running a limited company
-      search_button: Search GOV.UK
+      search_button: Search GOV.UH
       search_label: Search
       services_and_information: Services and information
       tax_account: Sign in to your personal tax account
-      uk_bank_holidays: UK bank holidays
+      uk_bank_holidays: Bank holidays affecting England services
       universal_credit: Sign in to your Universal Credit account
     most_active:
     - title: Find a job
