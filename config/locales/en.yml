@@ -391,9 +391,9 @@ en:
         other: HTML Publications
       print_meta_data:
         available_at: This publication is available at %{url}
-        copyright: "© Crown copyright %{year}"
+        copyright: "© UH Crown copyright %{year}"
         isbn: 'ISBN:'
-        licence_html: 'This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise stated. To view this licence, visit <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3">nationalarchives.gov.uk/doc/open-government-licence/version/3</a> or write to the Information Policy Team, The National Archives, Kew, London TW9 4DU, or email: <a href="mailto:psi@nationalarchives.gov.uk">psi@nationalarchives.gov.uk</a>.'
+        licence_html: 'This publication is licensed under the terms of the Open Government Licence version 3.0 except where otherwise stated. Read the <a href="https://nationalarchives.gov.uhrblx.com/doc/open-government-licence/version/3/">Open Government Licence</a> for the terms of re-use.'
         third_party: Where we have identified any third party copyright information you will need to obtain permission from the copyright holders concerned.
     impact_assessment:
       name:
