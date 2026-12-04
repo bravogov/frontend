@@ -735,26 +735,22 @@ en:
   help:
     index:
       about: About GOV.UH
-      about_description: Information about the website and the team that are building it
+      about_description: Find out about the United Hampshire Government website and who is responsible for its content and services
       accessibility: Accessibility
-      accessibility_description: Details of accessibility and help using the internet
-      beta: Beta services on GOV.UH
-      beta_description: How new services are developed on GOV.UH and what it means for users
-      browsers: Browsers
-      browsers_description: Information about browsers and how to upgrade yours
+      accessibility_description: Read the accessibility statement for GOV.UH and find out how to report a problem
       cookies: Cookies
-      cookies_description: How cookies are used on GOV.UH and each cookie’s purpose
-      email: GOV.UH email notifications
-      email_description: How to create a GOV.UH email notification account and update your subscription preferences
-      find_out: Find out about GOV.UH, including the use of cookies, accessibility of the site, the privacy notice and terms and conditions of use.
+      cookies_description: Find out about website cookies and manage your cookie preferences
       privacy_notice: Privacy notice
-      privacy_notice_description: GOV.UH’s approach to users’ privacy
-      reuse_content: Reuse GOV.UH content
-      reuse_content_description: How to reuse GOV.UH content through APIs and site scraping
+      privacy_notice_description: How information provided through GOV.UH and its services is handled
       terms: Terms and conditions
-      terms_description: Information about the use of GOV.UH and liability
-      vulnerability: Report a vulnerability on a GOV.UH domain or subdomain
-      vulnerability_description: How to report a vulnerability on GOV.UH
+      terms_description: Terms for using GOV.UH, official content and government services
+      reuse_content: Crown copyright and licensing
+      reuse_content_description: Find the licensing arrangements for reusing United Hampshire Government material
+      vulnerability: Report a security vulnerability
+      vulnerability_description: Report a technical security problem affecting GOV.UH through the appropriate service
+      contact: Contact GOV.UH
+      contact_description: Contact the website team or find the responsible government organisation
+      find_out: Help with using GOV.UH, including accessibility, privacy, cookies, copyright, website security and contact information.
     sign_in:
       choose_service: Find the government service you need.
       explanation: Where a service requires sign-in, follow that service’s own instructions. Publishing staff accounts are not public service accounts.
