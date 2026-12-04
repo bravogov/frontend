@@ -66,24 +66,7 @@
         secondary_solid: true %>
     </form>
 
-    <div class="govuk-!-width-full app-promo">
-      <%= render "govuk_publishing_components/components/image_card", {
-        two_thirds: true,
-        href: "/guidance/download-the-govuk-app",
-        image_src: asset_path("app-promo/govuk-app-icon.png"),
-        heading_text: "Get the GOV.UK app",
-        description: "Your government services and information, on the go.",
-        data_attributes: {
-          module: "ga4-link-tracker",
-          ga4_link: {
-            event_name: "navigation",
-            type: "image card",
-            index: { index_link: 1 },
-            index_total: 1,
-          },
-        },
-      } %>
-    </div>
+
 
   </div>
 </div>
