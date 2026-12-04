@@ -115,7 +115,7 @@ en:
     javascript_list:
     - reloading the page
     - turning on Javascript in your browser
-    lux_explain: We also use LUX Real User Monitoring software cookies from SpeedCurve to measure your web performance experience while visiting GOV.UK.
+    lux_explain: We also use LUX Real User Monitoring software cookies from SpeedCurve to measure your web performance experience while visiting GOV.UH.
     lux_info: LUX software cookies collect and store information about how well pages performed on your device, including whether there were any performance bottlenecks or JavaScript errors.
     off-campaigns: Do not use cookies that help with communications and marketing
     off-settings: Do not use cookies that remember my settings on the site
@@ -126,9 +126,9 @@ en:
     pages_visited: the pages you visit and how long you spend on each page
     preferences: These cookies do things like remember your preferences and the choices you make, to personalise your experience of using the site.
     save_changes: Save changes
-    services: Government digital services are run by different government departments, such as the Department for Work and Pensions (DWP) and HM Revenue and Customs (HMRC).
+    services: GOV.UH services are provided by the government organisations responsible for them. Each service may have its own cookie settings.
     services_additional: These services may set additional cookies and, if so, will have their own cookie policy and banner linking to it.
-    third_parties: These cookies may be set by third party websites and do things like measure how you view YouTube videos that are on GOV.UK.
+    third_parties: These cookies may be set by third-party websites and do things like measure how you view YouTube videos on GOV.UH.
     types:
       campaigns:
         heading: Cookies that help with our communications and marketing
